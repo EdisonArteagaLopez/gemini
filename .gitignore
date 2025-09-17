@@ -1,0 +1,9 @@
+# Python virtual environment
+venv/
+
+# Secret credentials files
+credentials/
+*.json
+
+# Python cache
+__pycache__/
