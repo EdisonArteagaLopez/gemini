@@ -11,7 +11,7 @@ def main():
     # --- 2. CONFIGURA TU PROYECTO ---
     project_id = "gestor-ia-nuevo-123456"  
     location = "us-central1"  # ✅ cambiado de us-east1 a us-central1 (región principal con soporte Gemini)
-    model_name = "gemini-2.0-flash-001"  # ✅ cambiado de gemini-1.0-pro a gemini-1.5-pro (modelo vigente)
+    model_name = "gemini-2.0-flash-001"  # ✅ cambiado de gemini-1.0-pro a gemini-2.0-flash-001 (modelo vigente)
 
     # --- CÓDIGO PARA LLAMAR A GEMINI ---
     vertexai.init(project=project_id, location=location)
